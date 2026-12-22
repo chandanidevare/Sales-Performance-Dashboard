@@ -65,7 +65,7 @@ h2, h3 {
 @st.cache_data
 def load_data():
     data = pd.read_csv(
-        "Dataset/sales_data.csv",
+        "dataset/sales_data.csv",
         encoding="latin1"
     )
 
